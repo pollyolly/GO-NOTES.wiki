@@ -1,5 +1,9 @@
 Welcome to the GO-NOTES wiki!
 
+### Go Module
+
+### 
+
 ### Variables
 
 ### Data Types
@@ -7,8 +11,12 @@ Welcome to the GO-NOTES wiki!
 ### Arrays
 
 ### Functions
+Go function are sensitive should start to Capital Case
+```
+func Test(){}
+```
 
-### Channels
+### Channels (For Asynchronous)
 
 ### Struct
 
