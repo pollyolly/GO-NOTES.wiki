@@ -11,7 +11,7 @@ Welcome to the GO-NOTES wiki!
 ### Arrays
 
 ### Functions
-Go function are sensitive should start to Capital Case
+Go function names are sensitive it should start to Capital Letter
 ```
 func Test(){}
 ```
