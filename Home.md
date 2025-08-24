@@ -126,7 +126,7 @@ func main() {
 
 ### Struct
 
-### Go File
+### Enums
 
 ### Resources
 
