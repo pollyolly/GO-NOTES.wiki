@@ -14,7 +14,47 @@ func testOnly(){} //Accessible within package (Private)
 func Test(){} //Accessible to other package (Public)
 ```
 
-### Go Module and Package
+### Module
+Create a Go Module folder
+```bash
+$mkdir sample_module
+$go mod init example.com/sample_module
+```
+Now the folder contain the go.mod (Go Module). 
+```bash
+sample_module/
+-- go.mod
+```
+Include other Module to current Module
+```
+$cd sample_module/
+$go mod edit -replace example.com/other_module=../other_module
+$go mod tidy
+```
+The code below will be added in the go.mod of sample_module.
+```
+//sample_module/go.mod
+module example.com/sample_module
+ 
+go 1.25.0
+ 
+replace example.com/other_module => ../other_module
+
+require example.com/other_module v0.0.0-00010101000000-000000000000
+```
+We can now use the codes and packages from other_module by importing the other_module in go file.
+```go
+//sample_module/sample_package/sample.go
+package sample
+import(
+  //Importing the other_module folder
+  "example.com/other_module"
+  //We can also include the package folder from other_module
+  "example.com/other_module/other_package"
+)
+func main(){}
+```
+### Package
 Go file that use "package main" in a Go Module can share code
 ```go
 //hello.go
@@ -26,7 +66,6 @@ func main(){
 package main
 func Test(){}
 ```
-
 ### Go Workspace
 
 ### Data Types
