@@ -14,7 +14,7 @@ func testOnly(){} //Accessible within package (Private)
 func Test(){} //Accessible to other package (Public)
 ```
 
-### Go File Architecture
+### Go Module and Package
 Go file that use "package main" in a Go Module can share code
 ```go
 //hello.go
@@ -27,7 +27,7 @@ package main
 func Test(){}
 ```
 
-### 
+### Go Workspace
 
 ### Variables
 
