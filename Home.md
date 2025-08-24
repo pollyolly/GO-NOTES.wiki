@@ -2,7 +2,7 @@ Welcome to the GO-NOTES wiki!
 
 ### Go File Architecture
 Go file that use "package main" in a Go Module can share code
-```
+```go
 //hello.go
 package main
 func main(){
@@ -41,7 +41,7 @@ func main(){
 multiple return
 ```
 func Test(name string)(string, int) {
-   return "john", 45
+   return "john", 45 //return string and int
 }
 ```
 
