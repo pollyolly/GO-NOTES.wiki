@@ -122,6 +122,46 @@ func main() {
    FullName("john", "doe") 
 }
 ```
+Variadic function
+```go
+package main
+import "fmt"
+func sum(nums ...int){
+    fmt.Print(nums, " ")
+    total := 0
+    for _, num := range nums {
+        total += num 
+    }   
+    fmt.Println(total)
+}
+func main(){
+    sum(1, 2, 3)
+    numbers := []int{2, 4, 5, 8}
+    sum(numbers...)
+}
+//Output:
+[1 2 3] 6
+[2 4 5 8] 19
+```
+Closure
+```go
+package main
+import "fmt"
+
+func intSequence() func() int {
+    i := 0
+    return func() int {
+        i++ 
+        return i
+    }   
+}
+func main(){
+    nextInt := intSequence()
+
+    fmt.Println(nextInt())
+    fmt.Println(nextInt())
+}
+```
 ### Channels (For Asynchronous)
 
 ### Struct
