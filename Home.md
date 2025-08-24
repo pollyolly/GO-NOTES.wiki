@@ -148,9 +148,9 @@ Closure
 package main
 import "fmt"
 
-func intSequence() func() int {
+func intSequence() func() int { //expect a return function with int
     i := 0
-    return func() int {
+    return func() int { //return a function
         i++ 
         return i
     }   
