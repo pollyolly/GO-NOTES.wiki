@@ -22,11 +22,11 @@ func Test(){}
 ### Arrays
 
 ### Functions
-Go function names are sensitive it should start to Capital Letter
+Function start with Capital letter are public (access in other package) while Small letter are private (within package).
 ```
 func Test(){}
 ```
-Go Multiple return
+multiple return
 ```
 func Test(name string)(string, int) {
    return "john", 45
