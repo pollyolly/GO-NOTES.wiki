@@ -1,5 +1,19 @@
 Welcome to the GO-NOTES wiki!
 
+### Go
+Capital letters are Public and Small letters are Private
+```go
+type MyPublicStruct struct { //Accessible to other package (Public)
+    ExportedField string // Accessible to other package (Public)
+    privateField  int    // Accessible within package (Private)
+}
+type myPrivateStruct struct { // Accessible within package (Private)
+    Data string // Accessible to other package (Public)
+}
+func testOnly(){} //Accessible within package (Private)
+func Test(){} //Accessible to other package (Public)
+```
+
 ### Go File Architecture
 Go file that use "package main" in a Go Module can share code
 ```go
