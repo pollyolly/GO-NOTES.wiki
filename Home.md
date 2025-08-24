@@ -29,12 +29,26 @@ func Test(){}
 
 ### Go Workspace
 
-### Variables
-
 ### Data Types
 
 ### Arrays
 
+### Variable
+Short Variable Declaration
+```go
+func main() { 
+   //var name string
+   //name = FullName("john", "doe") 
+   
+   //This is same to "short variable declaration" :=
+   name := FullName("john", "doe")  
+   fmt.Println(name)
+}
+func FullName(fname string, lname string) (name string) {
+   name = fname + lname
+   return name
+}
+```
 ### Functions
 Function start with Capital letter are public (access in other package) while Small letter are private (within package).
 ```go
