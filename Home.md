@@ -52,13 +52,23 @@ func main(){
    testAgain()
 }
 ```
-multiple return
-```
+Multiple return
+```go
 func Test(name string)(string, int) {
    return "john", 45 //return string and int
 }
 ```
-
+Naked and Named return
+```go
+func FullName(fname string, lname string) (name string) {
+   name = fname + lname
+   return    //This is Naked return
+   //We can also do "return name"
+}
+func main() { 
+   FullName("john", "doe") 
+}
+```
 ### Channels (For Asynchronous)
 
 ### Struct
