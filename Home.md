@@ -16,12 +16,12 @@ func Test(){} //Accessible to other package (Public)
 
 ### Module
 Create a Go Module folder
-```bash
+```
 $mkdir sample_module
 $go mod init example.com/sample_module
 ```
 Now the folder contain the go.mod (Go Module). 
-```bash
+```
 sample_module/
 -- go.mod
 ```
