@@ -23,8 +23,20 @@ func Test(){}
 
 ### Functions
 Function start with Capital letter are public (access in other package) while Small letter are private (within package).
-```
+```go
+//module/package_one/package1.go
+package package1
 func Test(){}
+//module/package_two/package2.go
+package package2
+import(
+   "module/package_one"
+)
+func testAgain(){}
+func main(){
+   package1.Test()
+   testAgain()
+}
 ```
 multiple return
 ```
