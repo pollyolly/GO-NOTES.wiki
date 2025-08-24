@@ -42,3 +42,5 @@ func Test(name string)(string, int) {
 ### Resources
 
 [Go By Example](https://gobyexample.com/)
+
+[Go Tutorial](https://go.dev/doc/tutorial/)
