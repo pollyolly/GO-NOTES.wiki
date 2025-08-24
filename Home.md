@@ -1,7 +1,7 @@
 Welcome to the GO-NOTES wiki!
 
 ### Go
-Capital letters are Public and Small letters are Private
+Function, Fields, Struct start in Capital letters are Public and Small letters are Private
 ```go
 type MyPublicStruct struct { //Accessible to other package (Public)
     ExportedField string // Accessible to other package (Public)
