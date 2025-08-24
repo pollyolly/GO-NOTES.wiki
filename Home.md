@@ -116,7 +116,7 @@ Naked and Named return
 func FullName(fname string, lname string) (name string) {
    name = fname + lname
    return    //This is Naked return
-   //We can also do "return name"
+   //We can also do "return name" this is Named return
 }
 func main() { 
    FullName("john", "doe") 
