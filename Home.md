@@ -137,6 +137,32 @@ Variables without initial value are given with default value
 false - for the boolean type
 "" - (the empty string) for strings
 ```
+Variable assignment
+```go
+package main
+import "fmt"
+
+const (
+    g = 8
+    h = 3.9
+)
+var (
+    e = "Testing"
+    f = "Another one"
+)
+func main() {
+  var a, b = 6, "Sample"
+  c, d := 7, "Only"
+  fmt.Println(a) //6
+  fmt.Println(b) //Sample
+  fmt.Println(c) //7
+  fmt.Println(d) //Only
+  fmt.Println(e) //Testing
+  fmt.Println(f) //Another one
+  fmt.Println(g) // 8
+  fmt.Println(h) // 3.9
+}
+```
 ### Verbs 
 ### Arrays
 
