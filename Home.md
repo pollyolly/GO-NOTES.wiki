@@ -275,6 +275,21 @@ func main(){
     fmt.Println(result) //Output: 7
 }
 ```
+Function main and init 
+```go
+package main
+import "fmt"
+
+func main(){
+   fmt.Println("Main executed after init")
+}
+func init(){
+   fmt.Println("Init executed before main")
+}
+//Output:
+Init executed before main
+Main executed after init
+```
 ### Channels (For Asynchronous)
 
 ### Struct
