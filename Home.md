@@ -270,7 +270,9 @@ func main(){
     }
 }
 ```
-
+### Error Handling
+```
+```
 ### Resources
 
 [Go By Example](https://gobyexample.com/)
