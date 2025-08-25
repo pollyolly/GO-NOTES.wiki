@@ -275,6 +275,26 @@ func main(){
     fmt.Println(result) //Output: 7
 }
 ```
+Methods (Function with Receiver) are functions bound to a type ()
+```go
+package main
+
+import (
+	"fmt"
+	"math"
+)
+type TestStruct struct {
+	X, Y float64
+}
+//Receiver
+func (p TestStruct) TestResult(add int) float64 {
+	return math.Sqrt(p.X * p.X + p.Y * p.Y) + float64(add) //converting to float64
+}
+func main() {
+	v := TestStruct{3, 4}
+	fmt.Println(v.TestResult(4)) //Output: 9
+}
+```
 Function main and init 
 ```go
 package main
