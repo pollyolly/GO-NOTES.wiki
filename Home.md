@@ -67,7 +67,57 @@ package main
 func Test(){}
 ```
 ### Go Workspace
+We use Go Workspace to include multiple Module
+```
+$cd test_project
+$go work init ./hello_module
+```
+To add more Module use the command below.
+```
+$go work use ./greeting_module
+```
+The command above will generate the go.work file
+```go
+go 1.25.0
+use (
+    ./hello_module
+    ./greetings_module
+)
+```
+We can now include the module in our project
+```go
+//test_project/hello_module/module1/module1.go
+package main
 
+import (
+    "fmt"
+    "example.com/greetings_module/module2"
+)
+func Module1(){
+    fmt.Println("Module 1")
+}
+func main(){
+    module2.Module2()
+    Module1()
+}
+```
+```go
+//test_project/greetings_module/module2/module2.go
+package module2
+
+import (
+    "fmt"
+)
+func Module2(){
+    fmt.Println("Module2")
+}
+```
+To run the module 
+```
+$go run ./hello_module/module1/ 
+$go build ./hello_module/module1/
+$./module1
+```
 ### Variables
 
 ### Data Types and Verbs
