@@ -180,8 +180,9 @@ func Test(name string)(string, int) {
 ```
 Naked and Named return
 ```go
-func FullName(fname string, lname string) (name string) {
+func FullName(fname string, lname string) (name string, namejr string) {
    name = fname + lname
+   namejr = fname + lname + " jr."
    return    //This is Naked return
    //We can also do "return name" this is Named return
 }
@@ -244,6 +245,34 @@ func plus(num int) (result int) {
         result = 1 
     }   
     return
+}
+```
+Anonymous
+```go
+//Function without name
+func () {
+  fmt.Println("Anonymous func")
+}()
+```
+```go
+//Assigned to a variable
+add := func(x int) int {
+    return x + 2
+}
+fmt.Println(add(5)) //7
+```
+Function as parameter
+```go
+package main
+import "fmt"
+
+ func Operate(a, b int, AnotherOperation func(int, int) int) int {
+      return AnotherOperation(a, b)
+ }
+func main(){
+    add := func(x, y int) int { return x + y } 
+    result := Operate(3, 4, add)
+    fmt.Println(result) //Output: 7
 }
 ```
 ### Channels (For Asynchronous)
