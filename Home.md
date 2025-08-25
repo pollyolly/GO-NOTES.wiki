@@ -68,11 +68,12 @@ func Test(){}
 ```
 ### Go Workspace
 
-### Data Types
+### Variables
+
+### Data Types and Verbs
 
 ### Arrays
 
-### Variable
 Short Variable Declaration
 ```go
 func main() { 
