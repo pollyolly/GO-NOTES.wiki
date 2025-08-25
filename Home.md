@@ -119,7 +119,7 @@ $go build ./hello_module/module1/
 $./module1
 ```
 ### Variables
-Data Types and Verbs
+Data Types
 ```
 bool
 string
@@ -131,7 +131,13 @@ rune // alias for int32
 float32 float64
 complex64 complex128
 ```
-
+Variables without initial value are given with default value
+```
+0 - for numeric types
+false - for the boolean type
+"" - (the empty string) for strings
+```
+### Verbs 
 ### Arrays
 
 Short Variable Declaration
