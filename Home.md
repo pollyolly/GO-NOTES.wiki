@@ -192,9 +192,6 @@ func main() {
   fmt.Println(h) // 3.9
 }
 ```
-### Output Verbs 
-### Loops
-
 Short Variable Declaration
 ```go
 func main() { 
@@ -210,6 +207,8 @@ func FullName(fname string, lname string) (name string) {
    return name
 }
 ```
+### Output Verbs 
+### Loops
 ### Functions
 Function start with Capital letter are public (access in other package) while Small letter are private (within package).
 ```go
