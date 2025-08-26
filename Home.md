@@ -13,7 +13,18 @@ type myPrivateStruct struct { // Accessible within package (Private)
 func testOnly(){} //Accessible within package (Private)
 func Test(){} //Accessible to other package (Public)
 ```
+defer
+```go
+package main
+import "fmt"
 
+func main(){
+  defer Last() //Execute code in last line of main()
+  First()
+}
+func First() { fmt.Println("Print in first") }
+func Last() { fmt.Println("Print in last") }
+```
 ### Module
 Create a Go Module folder
 ```
@@ -335,6 +346,9 @@ func init(){
 //Output:
 Init executed before main
 Main executed after init
+```
+### Conditional
+```
 ```
 ### Channels (For Asynchronous)
 
