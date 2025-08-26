@@ -25,6 +25,24 @@ func main(){
 func First() { fmt.Println("Print in first") }
 func Last() { fmt.Println("Print in last") }
 ```
+goto
+```go
+package main
+import "fmt"
+
+func main(){
+    var x int = 10
+    y := 5
+        if x > 5 { 
+            fmt.Println("Value is greater: ", x)
+            goto Test
+        }   
+        Test:
+            if y < 9 { 
+                fmt.Println("Value is less: ", y)
+            }   
+}
+```
 ### Module
 Create a Go Module folder
 ```
