@@ -192,8 +192,8 @@ func main() {
   fmt.Println(h) // 3.9
 }
 ```
-### Verbs 
-### Arrays
+### Output Verbs 
+### Loops
 
 Short Variable Declaration
 ```go
