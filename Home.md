@@ -152,7 +152,7 @@ var (
 )
 func main() {
   var a, b = 6, "Sample"
-  c, d := 7, "Only"
+  c, d := 7, "Only"       //:= Short variable declaration operator 
   fmt.Println(a) //6
   fmt.Println(b) //Sample
   fmt.Println(c) //7
@@ -349,12 +349,12 @@ import "fmt"
 type Status int
 
 const (
-    StatusActive Status = iota
+    StatusActive Status = iota //iota automatically assign a number from 0 - 1 
     StatusPending
     StatusInactive
 )
 
-func (s Status) String() string {
+func (s Status) String() string { //Method type receiver 
     switch s {
         case StatusActive:
             return "Active"
