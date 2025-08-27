@@ -209,15 +209,21 @@ func FullName(fname string, lname string) (name string) {
 ```
 ### Output Verbs 
 ### Loops
-for and range
+for, range, break, continue
 ```go
 package main
 import (
     "fmt"
 )
 func main(){
-    names := []string{"John Cena", "Katy Perry", "Willima Roberts"}
+    names := []string{"John Cena", "Katy Perry", "William Roberts", "Jullian"}
     for i:=0; i < len(names); i++ {
+        if names[i] == "Katy Perry" {
+            continue //Use to Skip one or more iteration of the Loop. "Katy Perry" will no be printed)
+        }   
+        if names[i] == "William Roberts" {
+            break   //Use to Break/Terminate the Loop 
+        }   
         fmt.Println(names[i])
     }   
     numbers := []int{56 ,78, 90} 
@@ -225,12 +231,10 @@ func main(){
         fmt.Printf("%v\t%v\n", index, val)
     }   
     //Output:
-    John Cena
-    Katy Perry
-    Willima Roberts
-    0   56  
-    1   78  
-    2   90  
+    /* John Cena
+    0   56
+    1   78
+    2   90 */
 }
 ```
 ### Functions
