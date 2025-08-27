@@ -453,3 +453,5 @@ func main(){
 [Go By Example](https://gobyexample.com/)
 
 [Go Tutorial](https://go.dev/doc/tutorial/)
+
+[Go Tutorial Edge](https://www.youtube.com/watch?v=-Scg9INymBs&list=PLzUGFf4GhXBL4GHXVcMMvzgtO8-WEJIoY&index=18)
