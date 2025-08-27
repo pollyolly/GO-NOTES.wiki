@@ -371,6 +371,8 @@ Main executed after init
 
 ### Struct
 
+### Interface
+
 ### Enums
 ```go
 package main
