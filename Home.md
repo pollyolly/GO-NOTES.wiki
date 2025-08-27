@@ -209,6 +209,30 @@ func FullName(fname string, lname string) (name string) {
 ```
 ### Output Verbs 
 ### Loops
+for and range
+```go
+package main
+import (
+    "fmt"
+)
+func main(){
+    names := []string{"John Cena", "Katy Perry", "Willima Roberts"}
+    for i:=0; i < len(names); i++ {
+        fmt.Println(names[i])
+    }   
+    numbers := []int{56 ,78, 90} 
+    for index, val := range numbers {
+        fmt.Printf("%v\t%v\n", index, val)
+    }   
+    //Output:
+    John Cena
+    Katy Perry
+    Willima Roberts
+    0   56  
+    1   78  
+    2   90  
+}
+```
 ### Functions
 Function start with Capital letter are public (access in other package) while Small letter are private (within package).
 ```go
