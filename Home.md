@@ -235,6 +235,10 @@ func main(){
     0   56
     1   78
     2   90 */
+    for { //Infinite Loop
+       fmt.Println("Infinite Loop")
+    }
+    
 }
 ```
 ### Functions
