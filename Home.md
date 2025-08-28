@@ -448,6 +448,23 @@ func main(){
 
 [Verbs](https://www.w3schools.com/go/go_formatting_verbs.php)
 
+### Pointer
+```go
+package main
+import "fmt"
+
+func main(){
+    value := 42
+    pointer := &value
+
+    fmt.Printf("Value at address: %v\n", *pointer)
+
+    *pointer = 100 
+
+    fmt.Printf("New value:\t%v\n", value)
+}
+```
+
 ### Resources
 
 [Go By Example](https://gobyexample.com/)
