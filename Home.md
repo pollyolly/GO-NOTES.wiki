@@ -207,7 +207,6 @@ func FullName(fname string, lname string) (name string) {
    return name
 }
 ```
-### Output Verbs 
 ### Loops
 for, range, break, continue
 ```go
@@ -444,7 +443,7 @@ func main(){
 ### Error Handling
 ```
 ```
-### Output
+### Output Verbs
 
 [Verbs](https://www.w3schools.com/go/go_formatting_verbs.php)
 
