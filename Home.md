@@ -14,6 +14,7 @@ func testOnly(){} //Accessible within package (Private)
 func Test(){} //Accessible to other package (Public)
 ```
 defer
+- Execute code in the last line of main()
 ```go
 package main
 import "fmt"
@@ -26,6 +27,7 @@ func First() { fmt.Println("Print in first") }
 func Last() { fmt.Println("Print in last") }
 ```
 goto
+- Jump to the Labeled line.
 ```go
 package main
 import "fmt"
@@ -42,6 +44,39 @@ func main(){
                 fmt.Println("Value is less: ", y)
             }   
 }
+```
+select
+- Wait for multiple channel operation
+```go
+package main
+import (
+    "fmt"
+    "time"
+)
+func main() {
+    c1 := make(chan string)
+    c2 := make(chan string)
+
+    go func() {
+        time.Sleep(1 * time.Second)
+        c1 <- "one"
+    }()
+    go func() {
+        time.Sleep(2 * time.Second)
+        c2 <- "two"
+    }()
+    for range 2 {
+        select {
+        case msg1 := <-c1:
+            fmt.Println("received", msg1)
+        case msg2 := <-c2:
+            fmt.Println("received", msg2)
+        }
+    }
+}
+Output:
+received one
+received two
 ```
 ### Module
 Create a Go Module folder
